@@ -1,0 +1,152 @@
+# ---------------------------------------------------------------------------
+# 操作系统：三个简单部分 · 中文译注 —— MkDocs + Material
+# 章节页、目录、术语表由 scripts/build_site.py 生成；nav 会自动写入标记区间
+# ---------------------------------------------------------------------------
+site_name: "操作系统：三个简单部分"
+site_url: https://juanniaoxx.github.io/OSTEP_Chinese/
+site_description: "Operating Systems: Three Easy Pieces · 中文译注"
+site_author: "Remzi H. Arpaci-Dusseau、Andrea C. Arpaci-Dusseau"
+copyright: 译文仅供学习交流 · 原书版权归原作者与出版方所有
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  font: false
+  favicon: assets/favicon.svg
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\s\-\.，。；：、！？（）《》]+'
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      title: 本页目录
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      pygments_lang_class: true
+      anchor_linenums: false
+  - pymdownx.inlinehilite
+
+not_in_nav: |
+  /index.md
+  /contents.md
+
+# NAV:START
+nav:
+  - 第1卷　虚拟化:
+      - 第 2 章　操作系统导论: chapters/ch02.md
+      - 第 4 章　抽象：进程: chapters/ch04.md
+      - 第 5 章　进程 API: chapters/ch05.md
+      - 第 6 章　机制：受限直接执行: chapters/ch06.md
+      - 第 7 章　调度：导论: chapters/ch07.md
+      - 第 8 章　调度：多级反馈队列: chapters/ch08.md
+      - 第 9 章　调度：比例份额: chapters/ch09.md
+      - 第 10 章　多处理器调度（高级）: chapters/ch10.md
+      - 第 13 章　抽象：地址空间: chapters/ch13.md
+      - 第 14 章　内存 API: chapters/ch14.md
+      - 第 15 章　机制：地址转换: chapters/ch15.md
+      - 第 16 章　分段: chapters/ch16.md
+      - 第 17 章　空闲空间管理: chapters/ch17.md
+      - 第 18 章　分页：导论: chapters/ch18.md
+      - 第 19 章　分页：更快的地址转换（TLB）: chapters/ch19.md
+      - 第 20 章　分页：更小的页表: chapters/ch20.md
+      - 第 21 章　超越物理内存：机制: chapters/ch21.md
+      - 第 22 章　超越物理内存：策略: chapters/ch22.md
+      - 第 23 章　完整的虚拟内存系统: chapters/ch23.md
+  - 第2卷　并发:
+      - 第 26 章　并发：导论: chapters/ch26.md
+      - 第 27 章　线程 API: chapters/ch27.md
+      - 第 28 章　锁: chapters/ch28.md
+      - 第 29 章　基于锁的并发数据结构: chapters/ch29.md
+      - 第 30 章　条件变量: chapters/ch30.md
+      - 第 31 章　信号量: chapters/ch31.md
+      - 第 32 章　常见的并发问题: chapters/ch32.md
+      - 第 33 章　基于事件的并发（高级）: chapters/ch33.md
+  - 第3卷　持久化:
+      - 第 36 章　I/O 设备: chapters/ch36.md
+      - 第 37 章　硬盘驱动器: chapters/ch37.md
+      - 第 38 章　廉价磁盘冗余阵列（RAID）: chapters/ch38.md
+      - 第 39 章　文件与目录: chapters/ch39.md
+      - 第 40 章　文件系统实现: chapters/ch40.md
+      - 第 41 章　局部性与快速文件系统（FFS）: chapters/ch41.md
+      - 第 42 章　崩溃一致性：FSCK 与日志: chapters/ch42.md
+      - 第 43 章　日志结构文件系统（LFS）: chapters/ch43.md
+      - 第 44 章　基于闪存的固态硬盘: chapters/ch44.md
+      - 第 45 章　数据完整性与保护: chapters/ch45.md
+      - 第 48 章　分布式系统: chapters/ch48.md
+      - 第 49 章　Sun 的网络文件系统（NFS）: chapters/ch49.md
+      - 第 50 章　Andrew 文件系统（AFS）: chapters/ch50.md
+  - 附录:
+      - 术语表: glossary.md
+      - 关于本书: about.md
+# NAV:END
+
+extra:
+  generator: false
+  homepage: .
+  repo: https://github.com/juanniaoxx/OSTEP_Chinese
+  # BOOKNAV:START
+  booknav:
+    - text: 首页
+      link: .
+    - text: 目录
+      link: contents/
+    - text: 卷
+      children:
+        - text: 第1卷　虚拟化
+          link: chapters/ch02/
+        - text: 第2卷　并发
+          link: chapters/ch26/
+        - text: 第3卷　持久化
+          link: chapters/ch36/
+    - text: 附录
+      children:
+        - text: 术语表
+          link: glossary/
+        - text: 关于本书
+          link: about/
+# BOOKNAV:END
+
+extra_css:
+  - assets/css/book.css
+
+extra_javascript:
+  - assets/js/book.js

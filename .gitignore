@@ -1,0 +1,12 @@
+.venv/
+site/
+.local/
+__pycache__/
+*.pyc
+*.pdf
+
+# 由 scripts/build_site.py 生成
+docs/chapters/
+docs/images/
+docs/contents.md
+docs/glossary.md

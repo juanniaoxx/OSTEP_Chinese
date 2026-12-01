@@ -1,0 +1,129 @@
+en	zh	note	chapter
+abstraction	抽象		4
+address space	地址空间		4
+blocked	阻塞	进程状态	4
+context switch	上下文切换		4
+concurrency	并发		
+executable	可执行文件		4
+file descriptor	文件描述符		4
+heap	堆		4
+I/O	输入/输出	首次出现写「输入/输出（I/O）」	4
+kernel	内核		4
+mechanism	机制		4
+policy	策略		4
+process	进程		4
+process control block	进程控制块	PCB	4
+process list	进程列表		4
+program counter	程序计数器	PC	4
+ready	就绪	进程状态	4
+register	寄存器		4
+running	运行	进程状态	4
+scheduler	调度器		4
+stack	栈		4
+time sharing	分时		4
+virtualization	虚拟化		
+zombie	僵尸	进程状态	4
+space sharing	空间共享	与分时相对	4
+machinery	机件	底层机件（low-level machinery）	4
+machine state	机器状态		4
+stack pointer	栈指针		4
+frame pointer	帧指针		4
+instruction pointer	指令指针	IP	4
+persistent storage	持久存储		4
+suspend	挂起		4
+resume	恢复		4
+throughput	吞吐量		4
+interactive performance	交互性能		4
+workload	工作负载		4
+performance metric	性能指标		4
+static data	静态数据		4
+run-time stack	运行时栈	常简称「栈」	4
+entry point	入口点		4
+eager loading	立即加载		4
+lazy loading	惰性加载		4
+paging	分页	与「交换（swapping）」相区分	4
+swapping	交换		4
+scheduled	被调度		4
+descheduled	被取消调度		4
+process state	进程状态		4
+state transition	状态迁移		4
+resource utilization	资源利用率		4
+trace	跟踪记录		4
+packet	数据包		4
+persistence	持久化		
+flash-based SSD	基于闪存的固态硬盘		4
+register context	寄存器上下文		4
+task list	任务列表	进程列表的别名	4
+process descriptor	进程描述符		4
+kernel stack	内核栈		4
+trap frame	陷阱帧		4
+microkernel	微内核		4
+multiprogrammed system	多道程序系统		4
+return code	返回码		4
+CPU utilization	CPU 利用率		4
+shell	shell	保留原文，不译	
+trap	陷阱		6
+trap table	陷阱表		6
+user mode	用户态		6
+kernel mode	内核态		6
+system call	系统调用		6
+privileged operation	特权操作		6
+return-from-trap	从陷阱返回		6
+limited direct execution	受限直接执行	LDE	6
+timer interrupt	定时器中断		6
+job	作业	调度语境	7
+turnaround time	周转时间		7
+response time	响应时间		7
+convoy effect	护航效应		7
+time slice	时间片		7
+preemptive	抢占式		7
+lottery scheduling	彩票调度		9
+ticket	彩票		9
+stride scheduling	步长调度		9
+fair-share scheduler	公平份额调度器		9
+multi-level feedback queue	多级反馈队列	MLFQ	8
+priority boost	优先级提升		8
+starvation	饥饿		8
+multiprocessor scheduling	多处理器调度		10
+cache	缓存		10
+cache affinity	缓存亲和性		10
+cache coherence	缓存一致性		10
+virtual address	虚拟地址		13
+physical address	物理地址		13
+physical memory	物理内存		13
+multiprogramming	多道程序设计		13
+isolation	隔离		13
+memory leak	内存泄漏		14
+dangling pointer	悬空指针		14
+buffer overflow	缓冲区溢出		14
+double free	重复释放		14
+garbage collector	垃圾回收器		14
+thread	线程		26
+mutex	互斥量		27
+condition variable	条件变量		30
+semaphore	信号量		31
+deadlock	死锁		32
+race condition	竞态条件		26
+critical section	临界区		26
+file system	文件系统		39
+inode	索引节点		39
+directory	目录		39
+mount	挂载		39
+page table	页表		18
+page table entry	页表项	PTE	18
+translation lookaside buffer	转换后备缓冲器	TLB	19
+superblock	超级块		40
+bitmap	位图		40
+journaling	日志		42
+write-ahead logging	预写日志		42
+RAID	廉价磁盘冗余阵列	保留缩写 RAID	38
+checksum	校验和		45
+solid-state drive	固态硬盘	SSD	44
+pipe	管道		5
+socket	套接字		48
+remote procedure call	远程过程调用	RPC	48
+distributed file system	分布式文件系统		49
+page fault	缺页		21
+swap space	交换空间		21
+dirty bit	脏位		18
+valid bit	有效位		18

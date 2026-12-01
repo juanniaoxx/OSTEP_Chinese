@@ -1,0 +1,219 @@
+book:
+  title: 操作系统：三个简单部分
+  en_title: 'Operating Systems: Three Easy Pieces'
+  edition: Version 1.00（2018 年 8 月）
+  authors: Remzi H. Arpaci-Dusseau、Andrea C. Arpaci-Dusseau
+  publisher: Arpaci-Dusseau Books
+  site_url: https://juanniaoxx.github.io/OSTEP_Chinese/
+  repo: https://github.com/juanniaoxx/OSTEP_Chinese
+volumes:
+- 'no': 第1卷
+  zh: 虚拟化
+  en: Virtualization
+- 'no': 第2卷
+  zh: 并发
+  en: Concurrency
+- 'no': 第3卷
+  zh: 持久化
+  en: Persistence
+chapters:
+- num: 2
+  src: c2.md
+  vol: 0
+  zh: 操作系统导论
+  en: Introduction to Operating Systems
+- num: 4
+  src: c4.md
+  vol: 0
+  zh: 抽象：进程
+  en: 'The Abstraction: The Process'
+- num: 5
+  src: c5.md
+  vol: 0
+  zh: 进程 API
+  en: 'Interlude: Process API'
+- num: 6
+  src: c6.md
+  vol: 0
+  zh: 机制：受限直接执行
+  en: 'Mechanism: Limited Direct Execution'
+- num: 7
+  src: c7.md
+  vol: 0
+  zh: 调度：导论
+  en: 'Scheduling: Introduction'
+- num: 8
+  src: c8.md
+  vol: 0
+  zh: 调度：多级反馈队列
+  en: 'Scheduling: The Multi-Level Feedback Queue'
+- num: 9
+  src: c9.md
+  vol: 0
+  zh: 调度：比例份额
+  en: 'Scheduling: Proportional Share'
+- num: 10
+  src: c10.md
+  vol: 0
+  zh: 多处理器调度（高级）
+  en: Multiprocessor Scheduling (Advanced)
+- num: 13
+  src: c13.md
+  vol: 0
+  zh: 抽象：地址空间
+  en: 'The Abstraction: Address Spaces'
+- num: 14
+  src: c14.md
+  vol: 0
+  zh: 内存 API
+  en: 'Interlude: Memory API'
+- num: 15
+  src: c15.md
+  vol: 0
+  zh: 机制：地址转换
+  en: 'Mechanism: Address Translation'
+- num: 16
+  src: c16.md
+  vol: 0
+  zh: 分段
+  en: Segmentation
+- num: 17
+  src: c17.md
+  vol: 0
+  zh: 空闲空间管理
+  en: Free-Space Management
+- num: 18
+  src: c18.md
+  vol: 0
+  zh: 分页：导论
+  en: 'Paging: Introduction'
+- num: 19
+  src: c19.md
+  vol: 0
+  zh: 分页：更快的地址转换（TLB）
+  en: 'Paging: Faster Translations (TLBs)'
+- num: 20
+  src: c20.md
+  vol: 0
+  zh: 分页：更小的页表
+  en: 'Paging: Smaller Tables'
+- num: 21
+  src: c21.md
+  vol: 0
+  zh: 超越物理内存：机制
+  en: 'Beyond Physical Memory: Mechanisms'
+- num: 22
+  src: c22.md
+  vol: 0
+  zh: 超越物理内存：策略
+  en: 'Beyond Physical Memory: Policies'
+- num: 23
+  src: c23.md
+  vol: 0
+  zh: 完整的虚拟内存系统
+  en: Complete Virtual Memory Systems
+- num: 26
+  src: c26.md
+  vol: 1
+  zh: 并发：导论
+  en: 'Concurrency: An Introduction'
+- num: 27
+  src: c27.md
+  vol: 1
+  zh: 线程 API
+  en: 'Interlude: Thread API'
+- num: 28
+  src: c28.md
+  vol: 1
+  zh: 锁
+  en: Locks
+- num: 29
+  src: c29.md
+  vol: 1
+  zh: 基于锁的并发数据结构
+  en: Lock-based Concurrent Data Structures
+- num: 30
+  src: c30.md
+  vol: 1
+  zh: 条件变量
+  en: Condition Variables
+- num: 31
+  src: c31.md
+  vol: 1
+  zh: 信号量
+  en: Semaphores
+- num: 32
+  src: c32.md
+  vol: 1
+  zh: 常见的并发问题
+  en: Common Concurrency Problems
+- num: 33
+  src: c33.md
+  vol: 1
+  zh: 基于事件的并发（高级）
+  en: Event-based Concurrency (Advanced)
+- num: 36
+  src: c36.md
+  vol: 2
+  zh: I/O 设备
+  en: I/O Devices
+- num: 37
+  src: c37.md
+  vol: 2
+  zh: 硬盘驱动器
+  en: Hard Disk Drives
+- num: 38
+  src: c38.md
+  vol: 2
+  zh: 廉价磁盘冗余阵列（RAID）
+  en: Redundant Arrays of Inexpensive Disks (RAIDs)
+- num: 39
+  src: c39.md
+  vol: 2
+  zh: 文件与目录
+  en: 'Interlude: Files and Directories'
+- num: 40
+  src: c40.md
+  vol: 2
+  zh: 文件系统实现
+  en: File System Implementation
+- num: 41
+  src: c41.md
+  vol: 2
+  zh: 局部性与快速文件系统（FFS）
+  en: Locality and The Fast File System
+- num: 42
+  src: c42.md
+  vol: 2
+  zh: 崩溃一致性：FSCK 与日志
+  en: 'Crash Consistency: FSCK and Journaling'
+- num: 43
+  src: c43.md
+  vol: 2
+  zh: 日志结构文件系统（LFS）
+  en: Log-structured File Systems
+- num: 44
+  src: c44.md
+  vol: 2
+  zh: 基于闪存的固态硬盘
+  en: Flash-based SSDs
+- num: 45
+  src: c45.md
+  vol: 2
+  zh: 数据完整性与保护
+  en: Data Integrity and Protection
+- num: 48
+  src: c48.md
+  vol: 2
+  zh: 分布式系统
+  en: Distributed Systems
+- num: 49
+  src: c49.md
+  vol: 2
+  zh: Sun 的网络文件系统（NFS）
+  en: Sun's Network File System (NFS)
+- num: 50
+  src: c50.md
+  vol: 2
+  zh: Andrew 文件系统（AFS）
+  en: The Andrew File System (AFS)
